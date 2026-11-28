@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 21:46:16",
+  "last_updated": "2026-11-28 22:11:42",
   "servers": [
     {
       "channel_id": "2",
@@ -27,6 +27,15 @@
       "user_agent": "okhttp\/4.12.0",
       "referer": "https:\/\/wideiptv.top\/daddy.php?stream=beINAR2",
       "verified_at": "2026-11-28 21:46:16"
+    },
+    {
+      "channel_id": "1",
+      "channel_name": "beIN Sports 1",
+      "server_name": "Reezn HD",
+      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport1_hd",
+      "user_agent": "okhttp\/4.12.0",
+      "referer": "",
+      "verified_at": "2026-11-28 22:11:42"
     }
   ]
 }
