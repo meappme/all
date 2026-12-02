@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 22:05:02",
+  "last_updated": "2026-12-03 00:50:49",
   "servers": [
     {
       "channel_id": "1",
@@ -54,6 +54,15 @@
       "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/153.0.0.0 Safari\/537.36",
       "referer": "https:\/\/wideiptv.top\/daddy.php?stream=beINAR",
       "verified_at": "2026-12-02 22:05:02"
+    },
+    {
+      "channel_id": "2",
+      "channel_name": "beIN Sports 2",
+      "server_name": "Reezn HD",
+      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport2_hd",
+      "user_agent": "okhttp\/4.12.0",
+      "referer": "",
+      "verified_at": "2026-12-03 00:50:49"
     }
   ]
 }
