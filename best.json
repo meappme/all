@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 17:21:29",
+  "last_updated": "2026-12-05 18:43:04",
   "servers": [
     {
       "channel_id": "1",
@@ -36,6 +36,15 @@
       "user_agent": "okhttp\/4.12.0",
       "referer": "",
       "verified_at": "2026-12-05 17:21:29"
+    },
+    {
+      "channel_id": "3",
+      "channel_name": "beIN Sports 3",
+      "server_name": "Reezn FHD",
+      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport3_4k",
+      "user_agent": "okhttp\/4.12.0",
+      "referer": "",
+      "verified_at": "2026-12-05 18:43:04"
     }
   ]
 }
