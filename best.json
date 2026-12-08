@@ -1,33 +1,6 @@
 {
-  "last_updated": "2026-12-07 18:13:55",
+  "last_updated": "2026-12-08 20:06:23",
   "servers": [
-    {
-      "channel_id": "1",
-      "channel_name": "beIN Sports 1",
-      "server_name": "Reezn FHD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport1_4K",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-05 15:36:19"
-    },
-    {
-      "channel_id": "1",
-      "channel_name": "beIN Sports 1",
-      "server_name": "VIP 2",
-      "server_url": "Rget@https:\/\/wideiptv.top\/player\/beINAR|h.User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F153.0.0.0%20Safari%2F537.36|h.Referer=https%3A%2F%2Fwideiptv.top%2Fdaddy.php%3Fstream%3DbeINAR",
-      "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/153.0.0.0 Safari\/537.36",
-      "referer": "https:\/\/wideiptv.top\/daddy.php?stream=beINAR",
-      "verified_at": "2026-12-05 16:05:02"
-    },
-    {
-      "channel_id": "4",
-      "channel_name": "beIN Sports 4",
-      "server_name": "Reezn FHD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport4_4k",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-05 13:56:13"
-    },
     {
       "channel_id": "1",
       "channel_name": "beIN Sports 1",
@@ -35,52 +8,7 @@
       "server_url": "https:\/\/cp11.adabmedia.com\/hls2\/bein1.m3u8",
       "user_agent": "okhttp\/4.12.0",
       "referer": "",
-      "verified_at": "2026-12-05 17:21:29"
-    },
-    {
-      "channel_id": "3",
-      "channel_name": "beIN Sports 3",
-      "server_name": "Reezn FHD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport3_4k",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-05 18:43:04"
-    },
-    {
-      "channel_id": "2",
-      "channel_name": "beIN Sports 2",
-      "server_name": "Reezn FHD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport2_4K",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-05 20:07:58"
-    },
-    {
-      "channel_id": "3",
-      "channel_name": "beIN Sports 3",
-      "server_name": "Reezn SD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport3_dl",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-05 21:46:27"
-    },
-    {
-      "channel_id": "4",
-      "channel_name": "beIN Sports 4",
-      "server_name": "Reezn SD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport4_dl",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-06 20:32:22"
-    },
-    {
-      "channel_id": "2",
-      "channel_name": "beIN Sports 2",
-      "server_name": "Reezn SD",
-      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport2_dl",
-      "user_agent": "okhttp\/4.12.0",
-      "referer": "",
-      "verified_at": "2026-12-07 18:13:55"
+      "verified_at": "2026-12-08 20:06:23"
     }
   ]
 }
