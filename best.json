@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 22:52:47",
+  "last_updated": "2026-12-28 19:40:07",
   "servers": [
     {
       "channel_id": "1",
@@ -54,6 +54,15 @@
       "user_agent": "okhttp\/4.12.0",
       "referer": "",
       "verified_at": "2026-12-27 22:52:47"
+    },
+    {
+      "channel_id": "2",
+      "channel_name": "beIN Sports 2",
+      "server_name": "Reezn SD",
+      "server_url": "https:\/\/redperch.space\/dramacardinalv2.php?id=beinsport2_dl",
+      "user_agent": "okhttp\/4.12.0",
+      "referer": "",
+      "verified_at": "2026-12-28 19:40:07"
     }
   ]
 }
